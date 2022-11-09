@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace BlogIn.Application;
+namespace BlogIn.Api;
 
 public static class DependencyInjection
 {
@@ -9,6 +9,7 @@ public static class DependencyInjection
         services.AddControllers();
         services.AddEndpointsApiExplorer();
         services.AddSwaggerGen();
+        services.AddHttpContextAccessor();
 
         return services;
     }

@@ -1,8 +1,12 @@
+using BlogIn.Api;
+using BlogIn.Application;
+using BlogIn.Infrastructure;
+
 var builder = WebApplication.CreateBuilder(args);
 {
     builder.Services.AddPresentation()
                     .AddApplication()
-                    .AddInfrastructure();
+                    .AddInfrastructure(builder.Configuration);
 }
 
 var app = builder.Build();

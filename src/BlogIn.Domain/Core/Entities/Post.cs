@@ -1,4 +1,4 @@
-﻿using BlogIn.Domain.Primitives;
+﻿using BlogIn.Domain.Common.Primitives;
 
 namespace BlogIn.Domain.Core.Entities;
 
